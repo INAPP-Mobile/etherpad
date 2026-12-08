@@ -1,0 +1,7 @@
+{
+  "ADMIN_PASSWORD": {
+    "defaultValue": "${{secret(16)}}",
+    "description": "Password for the built-in admin user (username: admin) at /admin. Generated once; keep it safe.",
+    "isOptional": false
+  }
+}

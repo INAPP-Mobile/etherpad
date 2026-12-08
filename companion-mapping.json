@@ -1,0 +1,22 @@
+{
+  "etherpad": {
+    "ADMIN_PASSWORD": {
+      "description": "Password for the built-in admin user (username: admin) at /admin. Generated once; keep it safe.",
+      "value": "${{secret(16)}}"
+    },
+    "DB_HOST": {
+      "description": "PostgreSQL host. Auto-wired over the private network.",
+      "value": "${{postgres.RAILWAY_PRIVATE_DOMAIN}}"
+    },
+    "DB_PASS": {
+      "description": "PostgreSQL password. Auto-wired from the companion service.",
+      "value": "${{postgres.POSTGRES_PASSWORD}}"
+    }
+  },
+  "postgres": {
+    "POSTGRES_PASSWORD": {
+      "description": "Auto-generated PostgreSQL password for the etherpad user.",
+      "value": "${{secret(32)}}"
+    }
+  }
+}
