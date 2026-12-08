@@ -9,7 +9,7 @@
 #   domain attach). Etherpad v3 admin login runs through its built-in
 #   OIDC provider; a mismatched issuer/redirect breaks it behind
 #   Railway's TLS edge.
-# - ADMIN_SECRET / OIDC_COOKIE_KEY: derived from the generated
+# - ADMIN_SECRET / USER_SECRET / OIDC_COOKIE_KEY: derived from the generated
 #   ADMIN_PASSWORD so no upstream default ("admin") ships and the
 #   deploy form stays at one generated field.
 # - DB_HOST / DB_PASS: single-ref companion variables; user/db/port
@@ -30,6 +30,10 @@ fi
 if [ -z "$ADMIN_SECRET" ]; then
   ADMIN_SECRET=$(printf 'etherpad-oidc:%s' "$ADMIN_PASSWORD" | sha256sum | cut -d' ' -f1)
   export ADMIN_SECRET
+fi
+if [ -z "$USER_SECRET" ]; then
+  USER_SECRET=$(printf 'etherpad-user-oidc:%s' "$ADMIN_PASSWORD" | sha256sum | cut -d' ' -f1)
+  export USER_SECRET
 fi
 if [ -z "$OIDC_COOKIE_KEY" ]; then
   OIDC_COOKIE_KEY=$(printf 'etherpad-cookie:%s' "$ADMIN_PASSWORD" | sha256sum | cut -d' ' -f1)
