@@ -5,7 +5,7 @@ Etherpad is the real-time collaborative editor where authorship is the default: 
 ![Etherpad editor](assets/etherpad-editor.png)
 *Editor screenshot from the upstream README ([ether/etherpad-lite](https://github.com/ether/etherpad-lite), Apache-2.0).*
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/etherpad-2?utm_campaign=etherpad)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/etherpad-3?utm_campaign=etherpad)
 
 ## Source Repository
 

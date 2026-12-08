@@ -1,6 +1,6 @@
 # Deploy and Host
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/etherpad-2?utm_campaign=etherpad)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/etherpad-3?utm_campaign=etherpad)
 
 ![Etherpad editor](https://raw.githubusercontent.com/INAPP-Mobile/etherpad/main/assets/etherpad-editor.png)
 
